@@ -100,3 +100,8 @@ Requires `soffice` (LibreOffice) to generate the fixtures.
 ## Licence
 
 MIT.
+
+
+---
+
+If this tool saves you time, you can support its maintenance on Afdian: https://afdian.com/a/docstoolkit
